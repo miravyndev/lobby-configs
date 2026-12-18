@@ -1,0 +1,62 @@
+name: Update Lobby subscription
+
+on:
+  schedule:
+    # every 30 minutes (GitHub cron is best-effort and may start a little late)
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      max_candidates:
+        description: "Max candidate configs to test in this run"
+        required: false
+        default: "150"
+      per_config_timeout:
+        description: "Seconds allowed per config test"
+        required: false
+        default: "6"
+      workers:
+        description: "Parallel test workers"
+        required: false
+        default: "16"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lobby-subscription-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Xray-core and sing-box (official releases, SHA-256 verified)
+        run: bash scripts/install_cores.sh
+
+      - name: Collect, test and publish
+        env:
+          MAX_CANDIDATES: ${{ github.event.inputs.max_candidates || '150' }}
+          PER_CONFIG_TIMEOUT: ${{ github.event.inputs.per_config_timeout || '6' }}
+          WORKERS: ${{ github.event.inputs.workers || '16' }}
+        run: python3 scripts/pipeline.py
+
+      - name: Commit and push results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sub docs SUBSCRIPTION.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update Lobby subscription ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
