@@ -6,7 +6,7 @@ import json
 from urllib.parse import quote
 
 from parsers_alt import build_hysteria2, build_tuic, build_wireguard
-from parsers_common import BRAND, SkipConfig, scheme_of
+from parsers_common import BRAND, SkipConfig, protocol_name, scheme_of
 from parsers_vless import build_ss, build_trojan, build_vless
 from parsers_vmess import build_vmess, canonical_key, parse_vmess_json
 
