@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+
 from parsers_common import SkipConfig, _is_true
 
 def build_stream(params: dict, fallback_sni: str = "", force_tls: bool = False):
@@ -47,11 +48,11 @@ def build_stream(params: dict, fallback_sni: str = "", force_tls: bool = False):
         stream["security"] = "tls"
         stream["tlsSettings"] = tls
     elif security == "reality":
-        pbj = params.get("pbi") or params.get("publickey") or ""
+        pbk = params.get("pbk") or params.get("publickey") or ""
         sid = params.get("sid") or params.get("shortid") or ""
         spx = params.get("spx") or "/"
-        if not pbj:
-            raise SkipConfig("reality without pbj")
+        if not pbk:
+            raise SkipConfig("reality without pbk")
         if not (sni or host):
             raise SkipConfig("reality without sni")
         stream["security"] = "reality"
@@ -91,7 +92,8 @@ def build_stream(params: dict, fallback_sni: str = "", force_tls: bool = False):
             x["mode"] = params["mode"]
         extra = params.get("extra")
         if extra:
-            try:                parsed = json.loads(extra)
+            try:
+                parsed = json.loads(extra)
                 if isinstance(parsed, dict):
                     x["extra"] = parsed
             except Exception:
