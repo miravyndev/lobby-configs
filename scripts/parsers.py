@@ -26,7 +26,7 @@ def build_outbound(uri: str):
     scheme = scheme_of(uri)
     fn = _BUILDERS.get(scheme)
     if fn is None:
-        raise SkipConfig(f'unsupported scheme {scheme or '?'}")
+        raise SkipConfig(f"unsupported scheme {scheme or '?'}")
     return fn(uri)
 
 def flag_emoji(country_code: str) -> str:
