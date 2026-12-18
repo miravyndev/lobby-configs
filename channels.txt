@@ -1,0 +1,54 @@
+# Public Telegram channels that post free proxy configs (vless / vmess / trojan / ss / hysteria2 / tuic).
+# The pipeline reads the public web preview of each channel: https://t.me/s/<channel>
+# One channel per line, no @ needed. Lines starting with # are ignored.
+# Add or remove channels freely — dead ones are skipped automatically.
+
+# --- recently active channels seen in circulating configs (Dec 2026) ---
+allproconf
+canfingv2rayng
+filembad
+v2ray_configs_pool
+v2ray_configs_pools
+planb_net
+pirozi_argap
+v2ray_free_conf
+vpnfail_v2ray
+ConfigV2rayNG
+V2rayConfigList
+v2rayNG_Configs
+Daily_Configs
+abc_vpn_configs
+
+# --- from maintained collector lists ---
+Alpha_V2ray_Iran
+Farah_VPN
+iMTProto
+ZibaNabz
+vaddress
+Letiranbreath
+mitivpn
+xgvpn
+v2ray_alpha
+DailyV2RY
+proxystore11
+iranvpnet
+configv2rayforfree
+freeland8
+eliv2ray
+shadow_vpn
+hopev2ray
+v2all
+v2rayng_fast
+v2rayngvpn
+nap_v2ray
+metivip
+vpn_mafia
+bigavpn
+raydikalx
+v2rayng3
+V2Ray_FreedomIran
+MsV2ray
+ServerNett
+v2rayng_org
+V2rayN_Free
+vmessiran
