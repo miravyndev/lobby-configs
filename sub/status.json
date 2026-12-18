@@ -1,57 +1,58 @@
 {
   "brand": "The Lobby | لابی",
-  "generated_at": "2026-12-18T09:17:42Z",
-  "generated_at_tehran": "2026-12-18 12:47",
+  "generated_at": "2026-12-18T15:54:08Z",
+  "generated_at_tehran": "2026-12-18 19:24",
   "subscription_url": "https://raw.githubusercontent.com/miravyndev/lobby-configs/main/sub/lobby.txt",
   "plain_url": "https://raw.githubusercontent.com/miravyndev/lobby-configs/main/sub/lobby-plain.txt",
   "pages_url": "https://miravyndev.github.io/lobby-configs/",
   "stats": {
     "channels_total": 46,
     "channels_ok": 32,
-    "collected": 1805,
+    "collected": 1802,
     "candidates": 150,
     "tested": 150,
-    "alive": 76,
-    "published": 73,
-    "duration_s": 48.4,
+    "alive": 81,
+    "published": 81,
+    "duration_s": 34.5,
     "protocols": {
-      "vless": 35,
-      "ss": 27,
-      "vmess": 9,
-      "trojan": 2
+      "vless": 33,
+      "ss": 31,
+      "vmess": 14,
+      "trojan": 3
     },
     "countries": {
-      "NL": 22,
-      "DE": 16,
-      "US": 8,
+      "NL": 20,
+      "DE": 13,
+      "US": 12,
+      "GB": 6,
       "FI": 5,
-      "JP": 5,
-      "GB": 4,
-      "FR": 3,
-      "CA": 2,
-      "ES": 2,
-      "CH": 1,
-      "BE": 1,
-      "SE": 1,
-      "SG": 1,
-      "TR": 1,
-      "LT": 1
+      "IE": 4,
+      "BE": 4,
+      "CA": 3,
+      "ES": 3,
+      "JP": 3,
+      "CH": 2,
+      "FR": 2,
+      "IS": 1,
+      "TJ": 1,
+      "LU": 1,
+      "IT": 1
     },
     "channels": {
-      "allproconf": 18,
+      "allproconf": 12,
       "canfingv2rayng": 32,
-      "filembad": 102,
+      "filembad": 114,
       "v2ray_configs_pool": 13,
-      "v2ray_configs_pools": 110,
-      "planb_net": 147,
-      "pirozi_argap": 13,
-      "v2ray_free_conf": 20,
+      "v2ray_configs_pools": 102,
+      "planb_net": 146,
+      "pirozi_argap": 20,
+      "v2ray_free_conf": 19,
       "vpnfail_v2ray": 20,
-      "ConfigV2rayNG": 215,
+      "ConfigV2rayNG": 213,
       "V2rayConfigList": 20,
       "v2rayNG_Configs": 0,
       "Daily_Configs": 189,
-      "abc_vpn_configs": 19,
+      "abc_vpn_configs": 18,
       "Alpha_V2ray_Iran": 0,
       "Farah_VPN": 200,
       "iMTProto": 0,
@@ -60,7 +61,7 @@
       "Letiranbreath": 0,
       "mitivpn": 0,
       "xgvpn": 0,
-      "v2ray_alpha": 94,
+      "v2ray_alpha": 95,
       "DailyV2RY": 0,
       "proxystore11": 10,
       "iranvpnet": 2,
@@ -69,9 +70,9 @@
       "eliv2ray": 10,
       "shadow_vpn": 1,
       "hopev2ray": 117,
-      "v2all": 36,
+      "v2all": 35,
       "v2rayng_fast": 10,
-      "v2rayngvpn": 75,
+      "v2rayngvpn": 72,
       "nap_v2ray": 45,
       "metivip": 3,
       "vpn_mafia": 23,
@@ -87,161 +88,186 @@
     }
   },
   "protocols": {
-    "vless": 35,
-    "ss": 27,
-    "vmess": 9,
-    "trojan": 2
+    "vless": 33,
+    "ss": 31,
+    "vmess": 14,
+    "trojan": 3
   },
   "countries": {
-    "NL": 22,
-    "DE": 16,
-    "US": 8,
+    "NL": 20,
+    "DE": 13,
+    "US": 12,
+    "GB": 6,
     "FI": 5,
-    "JP": 5,
-    "GB": 4,
-    "FR": 3,
-    "CA": 2,
-    "ES": 2,
-    "CH": 1,
-    "BE": 1,
-    "SE": 1,
-    "SG": 1,
-    "TR": 1,
-    "LT": 1
+    "IE": 4,
+    "BE": 4,
+    "CA": 3,
+    "ES": 3,
+    "JP": 3,
+    "CH": 2,
+    "FR": 2,
+    "IS": 1,
+    "TJ": 1,
+    "LU": 1,
+    "IT": 1
   },
   "configs": [
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 67.220.95.3",
+      "name": "The Lobby | لابی | 🇨🇦 CA | 23.162.200.198",
       "protocol": "vmess",
-      "latency_ms": 8,
-      "exit_ip": "67.220.95.3",
-      "country": "US",
-      "source": "ConfigV2rayNG"
-    },
-    {
-      "name": "The Lobby | لابی | 🇺🇸 US | 142.202.49.107",
-      "protocol": "ss",
-      "latency_ms": 10,
-      "exit_ip": "142.202.49.107",
-      "country": "US",
-      "source": "abc_vpn_configs"
-    },
-    {
-      "name": "The Lobby | لابی | 🇨🇦 CA | 134.195.196.211",
-      "protocol": "vmess",
-      "latency_ms": 39,
-      "exit_ip": "134.195.196.211",
+      "latency_ms": 51,
+      "exit_ip": "23.162.200.198",
       "country": "CA",
-      "source": "vpnfail_v2ray"
+      "source": "v2ray_free_conf"
     },
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 216.106.178.233",
+      "name": "The Lobby | لابی | 🇺🇸 US | 185.215.132.144",
       "protocol": "ss",
-      "latency_ms": 43,
-      "exit_ip": "216.106.178.233",
+      "latency_ms": 69,
+      "exit_ip": "185.215.132.144",
       "country": "US",
-      "source": "abc_vpn_configs"
+      "source": "v2ray_free_conf"
     },
     {
       "name": "The Lobby | لابی | 🇺🇸 US | 185.215.132.134",
       "protocol": "ss",
-      "latency_ms": 46,
+      "latency_ms": 73,
       "exit_ip": "185.215.132.134",
       "country": "US",
       "source": "v2ray_configs_pool"
     },
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 169.197.142.22",
+      "name": "The Lobby | لابی | 🇺🇸 US | 157.254.251.140",
+      "protocol": "ss",
+      "latency_ms": 79,
+      "exit_ip": "157.254.251.140",
+      "country": "US",
+      "source": "Farah_VPN"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 138.197.89.234",
+      "protocol": "ss",
+      "latency_ms": 81,
+      "exit_ip": "138.197.89.234",
+      "country": "US",
+      "source": "v2all"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 193.151.160.131",
+      "protocol": "ss",
+      "latency_ms": 95,
+      "exit_ip": "193.151.160.131",
+      "country": "US",
+      "source": "vaddress"
+    },
+    {
+      "name": "The Lobby | لابی | 🇨🇦 CA | 198.1.233.32",
       "protocol": "vmess",
-      "latency_ms": 134,
-      "exit_ip": "169.197.142.22",
-      "country": "US",
-      "source": "v2rayng3"
+      "latency_ms": 116,
+      "exit_ip": "198.1.233.32",
+      "country": "CA",
+      "source": "ConfigV2rayNG"
     },
     {
-      "name": "The Lobby | لابی | 🇺🇸 US | 207.210.125.155",
+      "name": "The Lobby | لابی | 🇺🇸 US | 38.145.220.193",
       "protocol": "vless",
-      "latency_ms": 140,
-      "exit_ip": "207.210.125.155",
+      "latency_ms": 124,
+      "exit_ip": "38.145.220.193",
       "country": "US",
-      "source": "bigavpn"
+      "source": "vaddress"
     },
     {
-      "name": "The Lobby | لابی | 🇬🇧 GB | 198.244.201.129",
-      "protocol": "ss",
-      "latency_ms": 168,
-      "exit_ip": "198.244.201.129",
-      "country": "GB",
-      "source": "v2ray_configs_pool"
+      "name": "The Lobby | لابی | 🇺🇸 US | 38.91.107.49",
+      "protocol": "vmess",
+      "latency_ms": 143,
+      "exit_ip": "38.91.107.49",
+      "country": "US",
+      "source": "allproconf"
     },
     {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 159.253.3.18",
-      "protocol": "ss",
-      "latency_ms": 175,
-      "exit_ip": "159.253.3.18",
-      "country": "NL",
-      "source": "Daily_Configs"
+      "name": "The Lobby | لابی | 🇺🇸 US | 38.91.107.84",
+      "protocol": "vmess",
+      "latency_ms": 163,
+      "exit_ip": "38.91.107.84",
+      "country": "US",
+      "source": "ConfigV2rayNG"
     },
     {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.235",
+      "name": "The Lobby | لابی | 🇬🇧 GB | 198.244.202.215",
       "protocol": "ss",
-      "latency_ms": 176,
-      "exit_ip": "193.29.139.235",
-      "country": "NL",
-      "source": "Daily_Configs"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.235",
-      "protocol": "ss",
-      "latency_ms": 177,
-      "exit_ip": "193.29.139.235",
-      "country": "NL",
-      "source": "v2rayngvpn"
-    },
-    {
-      "name": "The Lobby | لابی | 🇬🇧 GB | 38.114.120.191",
-      "protocol": "ss",
-      "latency_ms": 177,
-      "exit_ip": "38.114.120.191",
+      "latency_ms": 218,
+      "exit_ip": "198.244.202.215",
       "country": "GB",
       "source": "Farah_VPN"
     },
     {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.203",
+      "name": "The Lobby | لابی | 🇮🇪 IE | 4.210.68.7",
       "protocol": "ss",
-      "latency_ms": 180,
-      "exit_ip": "193.29.139.203",
-      "country": "NL",
-      "source": "v2rayngvpn"
+      "latency_ms": 220,
+      "exit_ip": "4.210.68.7",
+      "country": "IE",
+      "source": "allproconf"
     },
     {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.168",
+      "name": "The Lobby | لابی | 🇳🇱 NL | 147.90.31.140",
       "protocol": "ss",
-      "latency_ms": 182,
-      "exit_ip": "193.29.139.168",
+      "latency_ms": 233,
+      "exit_ip": "147.90.31.140",
       "country": "NL",
-      "source": "v2rayngvpn"
+      "source": "Daily_Configs"
     },
     {
       "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.196",
       "protocol": "ss",
-      "latency_ms": 183,
+      "latency_ms": 235,
       "exit_ip": "193.29.139.196",
       "country": "NL",
       "source": "v2rayngvpn"
     },
     {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 185.176.204.143",
+      "name": "The Lobby | لابی | 🇳🇱 NL | 217.217.212.141",
       "protocol": "ss",
-      "latency_ms": 189,
-      "exit_ip": "185.176.204.143",
-      "country": "DE",
+      "latency_ms": 237,
+      "exit_ip": "217.217.212.141",
+      "country": "NL",
+      "source": "Daily_Configs"
+    },
+    {
+      "name": "The Lobby | لابی | 🇮🇸 IS | 158.173.199.135",
+      "protocol": "ss",
+      "latency_ms": 238,
+      "exit_ip": "158.173.199.135",
+      "country": "IS",
       "source": "vpnfail_v2ray"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 79.127.141.103",
+      "protocol": "ss",
+      "latency_ms": 241,
+      "exit_ip": "79.127.141.103",
+      "country": "DE",
+      "source": "Daily_Configs"
+    },
+    {
+      "name": "The Lobby | لابی | 🇬🇧 GB | 172.99.190.13",
+      "protocol": "ss",
+      "latency_ms": 242,
+      "exit_ip": "172.99.190.13",
+      "country": "GB",
+      "source": "Farah_VPN"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.239",
+      "protocol": "ss",
+      "latency_ms": 246,
+      "exit_ip": "193.29.139.239",
+      "country": "NL",
+      "source": "v2rayngvpn"
     },
     {
       "name": "The Lobby | لابی | 🇬🇧 GB | 141.98.101.178",
       "protocol": "ss",
-      "latency_ms": 195,
+      "latency_ms": 251,
       "exit_ip": "141.98.101.178",
       "country": "GB",
       "source": "v2rayng3"
@@ -249,450 +275,490 @@
     {
       "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.251",
       "protocol": "ss",
-      "latency_ms": 196,
+      "latency_ms": 256,
       "exit_ip": "193.29.139.251",
       "country": "NL",
-      "source": "v2ray_configs_pool"
+      "source": "v2rayngvpn"
     },
     {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.251",
+      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.152",
       "protocol": "ss",
-      "latency_ms": 200,
-      "exit_ip": "193.29.139.251",
+      "latency_ms": 257,
+      "exit_ip": "193.29.139.152",
+      "country": "NL",
+      "source": "v2all"
+    },
+    {
+      "name": "The Lobby | لابی | 🇬🇧 GB | 149.7.16.30",
+      "protocol": "ss",
+      "latency_ms": 258,
+      "exit_ip": "149.7.16.30",
+      "country": "GB",
+      "source": "Farah_VPN"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.164",
+      "protocol": "ss",
+      "latency_ms": 261,
+      "exit_ip": "193.29.139.164",
       "country": "NL",
       "source": "Daily_Configs"
     },
     {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.234",
+      "name": "The Lobby | لابی | 🇬🇧 GB | 141.98.101.181",
       "protocol": "ss",
-      "latency_ms": 207,
-      "exit_ip": "193.29.139.234",
+      "latency_ms": 262,
+      "exit_ip": "141.98.101.181",
+      "country": "GB",
+      "source": "V2rayConfigList"
+    },
+    {
+      "name": "The Lobby | لابی | 🇪🇸 ES | 108.181.70.23",
+      "protocol": "ss",
+      "latency_ms": 265,
+      "exit_ip": "108.181.70.23",
+      "country": "ES",
+      "source": "Farah_VPN"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.203",
+      "protocol": "ss",
+      "latency_ms": 269,
+      "exit_ip": "193.29.139.203",
       "country": "NL",
-      "source": "v2ray_alpha"
+      "source": "v2ray_configs_pool"
     },
     {
       "name": "The Lobby | لابی | 🇳🇱 NL | 156.67.120.205",
       "protocol": "ss",
-      "latency_ms": 216,
+      "latency_ms": 272,
       "exit_ip": "156.67.120.205",
       "country": "NL",
       "source": "vaddress"
     },
     {
-      "name": "The Lobby | لابی | 🇪🇸 ES | 193.178.115.41",
-      "protocol": "ss",
-      "latency_ms": 218,
-      "exit_ip": "193.178.115.41",
-      "country": "ES",
-      "source": "abc_vpn_configs"
-    },
-    {
-      "name": "The Lobby | لابی | 🇨🇭 CH | 23.166.88.189",
-      "protocol": "ss",
-      "latency_ms": 219,
-      "exit_ip": "23.166.88.189",
-      "country": "CH",
-      "source": "vpn_mafia"
-    },
-    {
-      "name": "The Lobby | لابی | 🇺🇸 US | 15.204.97.216",
-      "protocol": "vless",
-      "latency_ms": 234,
-      "exit_ip": "15.204.97.216",
-      "country": "US",
-      "source": "allproconf"
-    },
-    {
-      "name": "The Lobby | لابی | 🇫🇷 FR | 62.210.91.2",
-      "protocol": "vless",
-      "latency_ms": 259,
-      "exit_ip": "62.210.91.2",
-      "country": "FR",
-      "source": "filembad"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 51.158.206.34",
-      "protocol": "vless",
-      "latency_ms": 260,
-      "exit_ip": "51.158.206.34",
-      "country": "NL",
-      "source": "planb_net"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 87.86.208.131",
-      "protocol": "vless",
-      "latency_ms": 264,
-      "exit_ip": "87.86.208.131",
-      "country": "DE",
-      "source": "allproconf"
-    },
-    {
-      "name": "The Lobby | لابی | 🇫🇷 FR | 62.210.91.10",
-      "protocol": "vless",
-      "latency_ms": 264,
-      "exit_ip": "62.210.91.10",
-      "country": "FR",
-      "source": "planb_net"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 217.217.212.141",
-      "protocol": "vmess",
-      "latency_ms": 277,
-      "exit_ip": "217.217.212.141",
-      "country": "NL",
-      "source": "v2ray_alpha"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 209.38.42.238",
-      "protocol": "vmess",
-      "latency_ms": 278,
-      "exit_ip": "209.38.42.238",
-      "country": "NL",
-      "source": "V2rayConfigList"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 51.158.206.26",
-      "protocol": "vless",
-      "latency_ms": 285,
-      "exit_ip": "51.158.206.26",
-      "country": "NL",
-      "source": "filembad"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 152.70.58.201",
-      "protocol": "vless",
-      "latency_ms": 286,
-      "exit_ip": "152.70.58.201",
-      "country": "NL",
-      "source": "v2rayng_fast"
-    },
-    {
-      "name": "The Lobby | لابی | 🇧🇪 BE | 78.24.124.235",
-      "protocol": "vmess",
-      "latency_ms": 291,
-      "exit_ip": "78.24.124.235",
-      "country": "BE",
-      "source": "bigavpn"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 212.17.233.140",
-      "protocol": "vless",
-      "latency_ms": 291,
-      "exit_ip": "212.17.233.140",
-      "country": "DE",
-      "source": "V2rayConfigList"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 212.80.221.206",
-      "protocol": "vless",
-      "latency_ms": 295,
-      "exit_ip": "212.80.221.206",
-      "country": "DE",
-      "source": "ZibaNabz"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 151.247.101.82",
-      "protocol": "vless",
-      "latency_ms": 296,
-      "exit_ip": "151.247.101.82",
-      "country": "DE",
-      "source": "allproconf"
-    },
-    {
-      "name": "The Lobby | لابی | 🇸🇪 SE | 45.159.13.135",
-      "protocol": "vmess",
-      "latency_ms": 299,
-      "exit_ip": "45.159.13.135",
-      "country": "SE",
-      "source": "v2ray_alpha"
-    },
-    {
-      "name": "The Lobby | لابی | 🇫🇮 FI | 45.83.84.66",
-      "protocol": "vmess",
-      "latency_ms": 302,
-      "exit_ip": "45.83.84.66",
-      "country": "FI",
-      "source": "pirozi_argap"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 151.247.101.82",
-      "protocol": "vless",
-      "latency_ms": 306,
-      "exit_ip": "151.247.101.82",
-      "country": "DE",
-      "source": "filembad"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 212.80.221.206",
-      "protocol": "vless",
-      "latency_ms": 310,
-      "exit_ip": "212.80.221.206",
-      "country": "DE",
-      "source": "ZibaNabz"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 104.250.162.77",
-      "protocol": "vless",
-      "latency_ms": 310,
-      "exit_ip": "104.250.162.77",
-      "country": "DE",
-      "source": "bigavpn"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 195.123.221.36",
-      "protocol": "vless",
-      "latency_ms": 314,
-      "exit_ip": "195.123.221.36",
-      "country": "NL",
-      "source": "canfingv2rayng"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 51.158.206.34",
-      "protocol": "vless",
-      "latency_ms": 323,
-      "exit_ip": "51.158.206.34",
-      "country": "NL",
-      "source": "Daily_Configs"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 5.75.168.82",
-      "protocol": "vless",
-      "latency_ms": 332,
-      "exit_ip": "5.75.168.82",
-      "country": "DE",
-      "source": "allproconf"
-    },
-    {
-      "name": "The Lobby | لابی | 🇯🇵 JP | 8.216.4.146",
-      "protocol": "ss",
-      "latency_ms": 333,
-      "exit_ip": "8.216.4.146",
-      "country": "JP",
-      "source": "vpn_mafia"
-    },
-    {
-      "name": "The Lobby | لابی | 🇯🇵 JP | 8.216.14.14",
-      "protocol": "ss",
-      "latency_ms": 336,
-      "exit_ip": "8.216.14.14",
-      "country": "JP",
-      "source": "Farah_VPN"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 5.75.168.82",
-      "protocol": "vless",
-      "latency_ms": 349,
-      "exit_ip": "5.75.168.82",
-      "country": "DE",
-      "source": "filembad"
-    },
-    {
-      "name": "The Lobby | لابی | 🇫🇮 FI | 85.192.48.18",
-      "protocol": "vless",
-      "latency_ms": 353,
-      "exit_ip": "85.192.48.18",
-      "country": "FI",
-      "source": "v2rayng_fast"
-    },
-    {
-      "name": "The Lobby | لابی | 🇯🇵 JP | 8.216.18.170",
-      "protocol": "ss",
-      "latency_ms": 353,
-      "exit_ip": "8.216.18.170",
-      "country": "JP",
-      "source": "vpn_mafia"
-    },
-    {
       "name": "The Lobby | لابی | 🇯🇵 JP | 8.216.15.46",
       "protocol": "ss",
-      "latency_ms": 358,
+      "latency_ms": 275,
       "exit_ip": "8.216.15.46",
       "country": "JP",
       "source": "vpn_mafia"
     },
     {
-      "name": "The Lobby | لابی | 🇯🇵 JP | 8.211.128.146",
+      "name": "The Lobby | لابی | 🇯🇵 JP | 8.216.4.146",
       "protocol": "ss",
-      "latency_ms": 361,
-      "exit_ip": "8.211.128.146",
+      "latency_ms": 278,
+      "exit_ip": "8.216.4.146",
       "country": "JP",
-      "source": "V2rayConfigList"
+      "source": "vpn_mafia"
     },
     {
-      "name": "The Lobby | لابی | 🇨🇦 CA | 51.79.85.185",
+      "name": "The Lobby | لابی | 🇯🇵 JP | 8.216.18.170",
       "protocol": "ss",
-      "latency_ms": 378,
-      "exit_ip": "51.79.85.185",
-      "country": "CA",
-      "source": "Farah_VPN"
-    },
-    {
-      "name": "The Lobby | لابی | 🇫🇮 FI | 45.83.84.66",
-      "protocol": "vless",
-      "latency_ms": 378,
-      "exit_ip": "45.83.84.66",
-      "country": "FI",
-      "source": "pirozi_argap"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 147.45.50.220",
-      "protocol": "vless",
-      "latency_ms": 406,
-      "exit_ip": "147.45.50.220",
-      "country": "NL",
-      "source": "v2ray_configs_pools"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 147.45.50.220",
-      "protocol": "vless",
-      "latency_ms": 415,
-      "exit_ip": "147.45.50.220",
-      "country": "NL",
-      "source": "v2ray_configs_pools"
-    },
-    {
-      "name": "The Lobby | لابی | 🇫🇮 FI | 104.28.158.44",
-      "protocol": "vless",
-      "latency_ms": 416,
-      "exit_ip": "104.28.158.44",
-      "country": "FI",
-      "source": "vpnfail_v2ray"
-    },
-    {
-      "name": "The Lobby | لابی | 🇸🇬 SG | 149.88.23.202",
-      "protocol": "vmess",
-      "latency_ms": 488,
-      "exit_ip": "149.88.23.202",
-      "country": "SG",
-      "source": "v2ray_free_conf"
-    },
-    {
-      "name": "The Lobby | لابی | 🇹🇷 TR | 206.1.103.201",
-      "protocol": "vless",
-      "latency_ms": 564,
-      "exit_ip": "206.1.103.201",
-      "country": "TR",
-      "source": "canfingv2rayng"
+      "latency_ms": 282,
+      "exit_ip": "8.216.18.170",
+      "country": "JP",
+      "source": "vpn_mafia"
     },
     {
       "name": "The Lobby | لابی | 🇪🇸 ES | 193.178.115.11",
       "protocol": "ss",
-      "latency_ms": 569,
+      "latency_ms": 284,
       "exit_ip": "193.178.115.11",
       "country": "ES",
-      "source": "abc_vpn_configs"
-    },
-    {
-      "name": "The Lobby | لابی | 🇺🇸 US | 20.94.203.228",
-      "protocol": "vless",
-      "latency_ms": 649,
-      "exit_ip": "20.94.203.228",
-      "country": "US",
-      "source": "ConfigV2rayNG"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 217.179.5.72",
-      "protocol": "vless",
-      "latency_ms": 774,
-      "exit_ip": "217.179.5.72",
-      "country": "DE",
-      "source": "pirozi_argap"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 179.254.166.8",
-      "protocol": "vless",
-      "latency_ms": 820,
-      "exit_ip": "179.254.166.8",
-      "country": "DE",
-      "source": "v2ray_alpha"
-    },
-    {
-      "name": "The Lobby | لابی | 🇬🇧 GB | 45.154.205.76",
-      "protocol": "vless",
-      "latency_ms": 877,
-      "exit_ip": "45.154.205.76",
-      "country": "GB",
       "source": "Farah_VPN"
     },
     {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 91.107.188.129",
+      "name": "The Lobby | لابی | 🇨🇭 CH | 23.166.88.189",
+      "protocol": "ss",
+      "latency_ms": 291,
+      "exit_ip": "23.166.88.189",
+      "country": "CH",
+      "source": "vpn_mafia"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.161",
+      "protocol": "ss",
+      "latency_ms": 306,
+      "exit_ip": "193.29.139.161",
+      "country": "NL",
+      "source": "Daily_Configs"
+    },
+    {
+      "name": "The Lobby | لابی | 🇨🇭 CH | 79.127.184.75",
+      "protocol": "ss",
+      "latency_ms": 327,
+      "exit_ip": "79.127.184.75",
+      "country": "CH",
+      "source": "pirozi_argap"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 217.217.212.141",
+      "protocol": "vmess",
+      "latency_ms": 347,
+      "exit_ip": "217.217.212.141",
+      "country": "NL",
+      "source": "V2rayConfigList"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 217.217.212.171",
       "protocol": "vless",
-      "latency_ms": 1036,
-      "exit_ip": "91.107.188.129",
+      "latency_ms": 352,
+      "exit_ip": "217.217.212.171",
+      "country": "NL",
+      "source": "v2ray_free_conf"
+    },
+    {
+      "name": "The Lobby | لابی | 🇹🇯 TJ | 186.241.190.145",
+      "protocol": "vmess",
+      "latency_ms": 356,
+      "exit_ip": "186.241.190.145",
+      "country": "TJ",
+      "source": "filembad"
+    },
+    {
+      "name": "The Lobby | لابی | 🇱🇺 LU | 158.173.198.137",
+      "protocol": "vless",
+      "latency_ms": 356,
+      "exit_ip": "158.173.198.137",
+      "country": "LU",
+      "source": "pirozi_argap"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 159.253.3.85",
+      "protocol": "vmess",
+      "latency_ms": 364,
+      "exit_ip": "159.253.3.85",
+      "country": "NL",
+      "source": "bigavpn"
+    },
+    {
+      "name": "The Lobby | لابی | 🇧🇪 BE | 78.24.124.173",
+      "protocol": "vmess",
+      "latency_ms": 369,
+      "exit_ip": "78.24.124.173",
+      "country": "BE",
+      "source": "v2ray_free_conf"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 104.250.162.6",
+      "protocol": "vmess",
+      "latency_ms": 379,
+      "exit_ip": "104.250.162.6",
       "country": "DE",
+      "source": "V2rayConfigList"
+    },
+    {
+      "name": "The Lobby | لابی | 🇧🇪 BE | 78.24.124.235",
+      "protocol": "vmess",
+      "latency_ms": 380,
+      "exit_ip": "78.24.124.235",
+      "country": "BE",
+      "source": "bigavpn"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 151.247.101.82",
+      "protocol": "vless",
+      "latency_ms": 380,
+      "exit_ip": "151.247.101.82",
+      "country": "DE",
+      "source": "planb_net"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 195.123.221.36",
+      "protocol": "vless",
+      "latency_ms": 382,
+      "exit_ip": "195.123.221.36",
+      "country": "NL",
       "source": "canfingv2rayng"
     },
     {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 91.107.188.129",
+      "name": "The Lobby | لابی | 🇩🇪 DE | 151.247.101.82",
       "protocol": "vless",
-      "latency_ms": 1061,
-      "exit_ip": "91.107.188.129",
-      "country": "DE",
-      "source": "allproconf"
-    },
-    {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 91.107.188.129",
-      "protocol": "vless",
-      "latency_ms": 1097,
-      "exit_ip": "91.107.188.129",
+      "latency_ms": 384,
+      "exit_ip": "151.247.101.82",
       "country": "DE",
       "source": "filembad"
     },
     {
-      "name": "The Lobby | لابی | 🇫🇮 FI | 13.143.164.94",
-      "protocol": "trojan",
-      "latency_ms": 1280,
-      "exit_ip": "13.143.164.94",
-      "country": "FI",
+      "name": "The Lobby | لابی | 🇩🇪 DE | 2.28.112.108",
+      "protocol": "vless",
+      "latency_ms": 384,
+      "exit_ip": "2.28.112.108",
+      "country": "DE",
+      "source": "filembad"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 151.247.101.82",
+      "protocol": "vless",
+      "latency_ms": 392,
+      "exit_ip": "151.247.101.82",
+      "country": "DE",
       "source": "bigavpn"
+    },
+    {
+      "name": "The Lobby | لابی | 🇮🇹 IT | 185.162.119.13",
+      "protocol": "vless",
+      "latency_ms": 396,
+      "exit_ip": "185.162.119.13",
+      "country": "IT",
+      "source": "v2ray_alpha"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 185.113.10.135",
+      "protocol": "vless",
+      "latency_ms": 402,
+      "exit_ip": "185.113.10.135",
+      "country": "NL",
+      "source": "planb_net"
+    },
+    {
+      "name": "The Lobby | لابی | 🇫🇷 FR | 62.210.91.2",
+      "protocol": "vless",
+      "latency_ms": 407,
+      "exit_ip": "62.210.91.2",
+      "country": "FR",
+      "source": "v2all"
+    },
+    {
+      "name": "The Lobby | لابی | 🇧🇪 BE | 78.24.124.105",
+      "protocol": "vless",
+      "latency_ms": 411,
+      "exit_ip": "78.24.124.105",
+      "country": "BE",
+      "source": "planb_net"
+    },
+    {
+      "name": "The Lobby | لابی | 🇪🇸 ES | 193.178.31.19",
+      "protocol": "vmess",
+      "latency_ms": 421,
+      "exit_ip": "193.178.31.19",
+      "country": "ES",
+      "source": "vpnfail_v2ray"
+    },
+    {
+      "name": "The Lobby | لابی | 🇧🇪 BE | 143.20.56.105",
+      "protocol": "vless",
+      "latency_ms": 426,
+      "exit_ip": "143.20.56.105",
+      "country": "BE",
+      "source": "planb_net"
+    },
+    {
+      "name": "The Lobby | لابی | 🇮🇪 IE | 212.80.221.206",
+      "protocol": "vless",
+      "latency_ms": 429,
+      "exit_ip": "212.80.221.206",
+      "country": "IE",
+      "source": "ZibaNabz"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 185.191.118.132",
+      "protocol": "vless",
+      "latency_ms": 441,
+      "exit_ip": "185.191.118.132",
+      "country": "DE",
+      "source": "planb_net"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 72.57.78.170",
+      "protocol": "vless",
+      "latency_ms": 442,
+      "exit_ip": "72.57.78.170",
+      "country": "NL",
+      "source": "v2ray_free_conf"
+    },
+    {
+      "name": "The Lobby | لابی | 🇫🇮 FI | 77.83.247.149",
+      "protocol": "vless",
+      "latency_ms": 445,
+      "exit_ip": "77.83.247.149",
+      "country": "FI",
+      "source": "v2rayng_fast"
     },
     {
       "name": "The Lobby | لابی | 🇳🇱 NL | 79.182.55.37",
       "protocol": "vless",
-      "latency_ms": 1762,
+      "latency_ms": 496,
       "exit_ip": "79.182.55.37",
       "country": "NL",
       "source": "v2ray_configs_pools"
     },
     {
-      "name": "The Lobby | لابی | 🇱🇹 LT | 185.69.54.109",
+      "name": "The Lobby | لابی | 🇩🇪 DE | 45.145.56.78",
       "protocol": "vless",
-      "latency_ms": 3056,
-      "exit_ip": "185.69.54.109",
-      "country": "LT",
-      "source": "v2ray_configs_pools"
-    },
-    {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 72.57.78.170",
-      "protocol": "vless",
-      "latency_ms": 3893,
-      "exit_ip": "72.57.78.170",
-      "country": "NL",
+      "latency_ms": 514,
+      "exit_ip": "45.145.56.78",
+      "country": "DE",
       "source": "vaddress"
     },
     {
-      "name": "The Lobby | لابی | 🇳🇱 NL | 193.29.139.184",
+      "name": "The Lobby | لابی | 🇩🇪 DE | 185.125.50.21",
+      "protocol": "vless",
+      "latency_ms": 519,
+      "exit_ip": "185.125.50.21",
+      "country": "DE",
+      "source": "v2ray_alpha"
+    },
+    {
+      "name": "The Lobby | لابی | 🇮🇪 IE | 212.80.221.206",
+      "protocol": "vless",
+      "latency_ms": 598,
+      "exit_ip": "212.80.221.206",
+      "country": "IE",
+      "source": "ZibaNabz"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 38.55.146.72",
+      "protocol": "vless",
+      "latency_ms": 630,
+      "exit_ip": "38.55.146.72",
+      "country": "US",
+      "source": "allproconf"
+    },
+    {
+      "name": "The Lobby | لابی | 🇬🇧 GB | 198.244.201.129",
       "protocol": "ss",
-      "latency_ms": 5506,
-      "exit_ip": "193.29.139.184",
-      "country": "NL",
-      "source": "v2rayngvpn"
+      "latency_ms": 648,
+      "exit_ip": "198.244.201.129",
+      "country": "GB",
+      "source": "v2ray_configs_pool"
     },
     {
       "name": "The Lobby | لابی | 🇫🇷 FR | 161.97.160.224",
       "protocol": "vless",
-      "latency_ms": 5665,
+      "latency_ms": 1087,
       "exit_ip": "161.97.160.224",
       "country": "FR",
       "source": "hopev2ray"
     },
     {
-      "name": "The Lobby | لابی | 🇩🇪 DE | 156.226.174.41",
+      "name": "The Lobby | لابی | 🇨🇦 CA | 198.1.233.169",
+      "protocol": "vmess",
+      "latency_ms": 1129,
+      "exit_ip": "198.1.233.169",
+      "country": "CA",
+      "source": "ConfigV2rayNG"
+    },
+    {
+      "name": "The Lobby | لابی | 🇫🇮 FI | 13.143.164.94",
       "protocol": "trojan",
-      "latency_ms": 5719,
-      "exit_ip": "156.226.174.41",
+      "latency_ms": 1341,
+      "exit_ip": "13.143.164.94",
+      "country": "FI",
+      "source": "ConfigV2rayNG"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 147.45.50.220",
+      "protocol": "vless",
+      "latency_ms": 1491,
+      "exit_ip": "147.45.50.220",
+      "country": "NL",
+      "source": "v2ray_configs_pools"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 2a01:4f8:c010:24b7::1",
+      "protocol": "vless",
+      "latency_ms": 1920,
+      "exit_ip": "2a01:4f8:c010:24b7::1",
       "country": "DE",
-      "source": "v2ray_free_conf"
+      "source": "canfingv2rayng"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 172.238.105.118",
+      "protocol": "vless",
+      "latency_ms": 2185,
+      "exit_ip": "172.238.105.118",
+      "country": "DE",
+      "source": "filembad"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 66.135.11.209",
+      "protocol": "vless",
+      "latency_ms": 2199,
+      "exit_ip": "66.135.11.209",
+      "country": "US",
+      "source": "abc_vpn_configs"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 178.105.180.142",
+      "protocol": "vmess",
+      "latency_ms": 2355,
+      "exit_ip": "178.105.180.142",
+      "country": "DE",
+      "source": "v2rayng3"
+    },
+    {
+      "name": "The Lobby | لابی | 🇫🇮 FI | 13.143.164.94",
+      "protocol": "trojan",
+      "latency_ms": 2653,
+      "exit_ip": "13.143.164.94",
+      "country": "FI",
+      "source": "planb_net"
+    },
+    {
+      "name": "The Lobby | لابی | 🇮🇪 IE | 212.80.221.206",
+      "protocol": "vless",
+      "latency_ms": 3292,
+      "exit_ip": "212.80.221.206",
+      "country": "IE",
+      "source": "ZibaNabz"
+    },
+    {
+      "name": "The Lobby | لابی | 🇫🇮 FI | 13.143.164.94",
+      "protocol": "trojan",
+      "latency_ms": 4093,
+      "exit_ip": "13.143.164.94",
+      "country": "FI",
+      "source": "vpnfail_v2ray"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 169.197.141.238",
+      "protocol": "vless",
+      "latency_ms": 4154,
+      "exit_ip": "169.197.141.238",
+      "country": "US",
+      "source": "ConfigV2rayNG"
+    },
+    {
+      "name": "The Lobby | لابی | 🇩🇪 DE | 91.107.135.163",
+      "protocol": "vless",
+      "latency_ms": 4243,
+      "exit_ip": "91.107.135.163",
+      "country": "DE",
+      "source": "v2ray_alpha"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 159.253.3.172",
+      "protocol": "vless",
+      "latency_ms": 4513,
+      "exit_ip": "159.253.3.172",
+      "country": "NL",
+      "source": "v2all"
+    },
+    {
+      "name": "The Lobby | لابی | 🇫🇮 FI | 85.192.48.18",
+      "protocol": "vless",
+      "latency_ms": 4987,
+      "exit_ip": "85.192.48.18",
+      "country": "FI",
+      "source": "v2rayng_fast"
+    },
+    {
+      "name": "The Lobby | لابی | 🇺🇸 US | 169.197.142.22",
+      "protocol": "vmess",
+      "latency_ms": 5016,
+      "exit_ip": "169.197.142.22",
+      "country": "US",
+      "source": "v2rayng3"
+    },
+    {
+      "name": "The Lobby | لابی | 🇳🇱 NL | 155.94.135.176",
+      "protocol": "vless",
+      "latency_ms": 5086,
+      "exit_ip": "155.94.135.176",
+      "country": "NL",
+      "source": "v2ray_alpha"
     }
   ]
 }
