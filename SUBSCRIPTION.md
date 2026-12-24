@@ -11,10 +11,10 @@
 | Web page | https://miravyndev.github.io/lobby-configs/ |
 | Run status (JSON) | `https://raw.githubusercontent.com/miravyndev/lobby-configs/main/sub/status.json` |
 
-Last run: **2026-12-24 13:15** (Tehran) · 2026-12-24T09:45:49Z (UTC)
-Published configs: **74** · Alive: 74 · Tested: 150 · Channels: 32/46
-Protocols: vless: 34, ss: 32, vmess: 8
-Countries: NL: 21, DE: 19, FR: 5, CH: 5, US: 4, JP: 4, CA: 2, GB: 2, TR: 2, AT: 1, FI: 1, ES: 1, IT: 1, RO: 1, IE: 1, MD: 1, EE: 1, BY: 1, KZ: 1
+Last run: **2026-12-24 20:29** (Tehran) · 2026-12-24T16:59:32Z (UTC)
+Published configs: **80** · Alive: 80 · Tested: 150 · Channels: 32/46
+Protocols: vless: 43, ss: 32, vmess: 4, trojan: 1
+Countries: NL: 19, DE: 15, US: 9, GB: 7, JP: 5, CH: 4, CA: 3, IT: 3, FR: 3, LT: 2, SE: 2, FI: 2, TR: 2, TM: 1, IE: 1, GR: 1, NG: 1
 
 ## How to use
 
